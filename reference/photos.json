@@ -1,27 +1,27 @@
 {
  "amd-ryzen-3-3200g": {
-  "triedAt": 1794557112200
+  "triedAt": 1797499698800
  },
  "amd-ryzen-5-4500": {
-  "triedAt": 1794557113646
+  "triedAt": 1797499699253
  },
  "amd-ryzen-5-4600g": {
-  "triedAt": 1794557114224
+  "triedAt": 1797499699721
  },
  "amd-ryzen-5-5500": {
-  "triedAt": 1794557114789
+  "triedAt": 1797499700300
  },
  "amd-ryzen-5-5500gt": {
-  "triedAt": 1794557115424
+  "triedAt": 1797499700789
  },
  "amd-ryzen-5-5600": {
-  "triedAt": 1794557116024
+  "triedAt": 1797499701186
  },
  "amd-ryzen-5-5600f": {
-  "triedAt": 1794557116669
+  "triedAt": 1797499701706
  },
  "amd-ryzen-5-5600gt": {
-  "triedAt": 1794557117822
+  "triedAt": 1797499702254
  },
  "amd-ryzen-5-5600x": {
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/AMD_Ryzen_5_5600X.jpg/960px-AMD_Ryzen_5_5600X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -30,10 +30,10 @@
   "license": "CC BY-SA 4.0"
  },
  "amd-ryzen-7-5700": {
-  "triedAt": 1794557119018
+  "triedAt": 1797499702790
  },
  "amd-ryzen-7-5700g": {
-  "triedAt": 1794557119686
+  "triedAt": 1797499703253
  },
  "amd-ryzen-7-5700x": {
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/I_Paired_AMD_Ryzen_7_5700x_With_Asus_Prime_A_320M-K_Motherboard.jpg/960px-I_Paired_AMD_Ryzen_7_5700x_With_Asus_Prime_A_320M-K_Motherboard.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -42,7 +42,7 @@
   "license": "CC0"
  },
  "amd-ryzen-7-5700x3d": {
-  "triedAt": 1794557120754
+  "triedAt": 1797499703712
  },
  "amd-ryzen-7-5800x": {
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/AMD_Ryzen_7_5800X_19342.jpg/960px-AMD_Ryzen_7_5800X_19342.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -51,7 +51,7 @@
   "license": "CC BY-SA 3.0"
  },
  "amd-ryzen-7-5800xt": {
-  "triedAt": 1794557122182
+  "triedAt": 1797499704205
  },
  "amd-ryzen-7-5800x3d": {
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/AMD_Ryzen_7_5800X3D.jpg/960px-AMD_Ryzen_7_5800X3D.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -66,28 +66,28 @@
   "license": "CC0"
  },
  "amd-ryzen-9-5900xt": {
-  "triedAt": 1794557124051
+  "triedAt": 1797499704699
  },
  "amd-ryzen-9-5950x": {
-  "triedAt": 1794557124634
+  "triedAt": 1797499705089
  },
  "amd-ryzen-5-7400f": {
-  "triedAt": 1794557125210
+  "triedAt": 1797499705594
  },
  "amd-ryzen-5-7500x3d": {
-  "triedAt": 1794557126496
+  "triedAt": 1797499706083
  },
  "amd-ryzen-5-7600x": {
-  "triedAt": 1794557127400
+  "triedAt": 1797499706848
  },
  "amd-ryzen-5-7600x3d": {
-  "triedAt": 1794557127991
+  "triedAt": 1797499707309
  },
  "amd-ryzen-7-7700": {
-  "triedAt": 1794557128731
+  "triedAt": 1797499707990
  },
  "amd-ryzen-9-7900": {
-  "triedAt": 1794557130609
+  "triedAt": 1797499708371
  },
  "amd-ryzen-9-7900x": {
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/AMD_Ryzen_9_7900X.jpg/960px-AMD_Ryzen_9_7900X.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -96,43 +96,43 @@
   "license": "CC BY-SA 4.0"
  },
  "amd-ryzen-9-7900x3d": {
-  "triedAt": 1794557131929
+  "triedAt": 1797499708987
  },
  "amd-ryzen-9-7950x": {
-  "triedAt": 1794557132556
+  "triedAt": 1797499709532
  },
  "amd-ryzen-9-7950x3d": {
-  "triedAt": 1794557133861
+  "triedAt": 1797499710111
  },
  "amd-ryzen-5-8500g": {
-  "triedAt": 1794557134873
+  "triedAt": 1797499710721
  },
  "amd-ryzen-5-8600g": {
-  "triedAt": 1794557135422
+  "triedAt": 1797499711361
  },
  "amd-ryzen-7-8700f": {
-  "triedAt": 1794557135923
+  "triedAt": 1797499711797
  },
  "amd-ryzen-7-8700g": {
-  "triedAt": 1794557136604
+  "triedAt": 1797499712336
  },
  "amd-ryzen-5-9500f": {
-  "triedAt": 1794557137252
+  "triedAt": 1797499712847
  },
  "amd-ryzen-5-9600": {
-  "triedAt": 1794557137870
+  "triedAt": 1797499713334
  },
  "amd-ryzen-7-9700f": {
-  "triedAt": 1794557138902
+  "triedAt": 1797499713831
  },
  "amd-ryzen-7-9850x3d": {
-  "triedAt": 1794557140473
+  "triedAt": 1797499714293
  },
  "amd-ryzen-9-9900x": {
-  "triedAt": 1794557140858
+  "triedAt": 1797499714713
  },
  "amd-ryzen-9-9900x3d": {
-  "triedAt": 1794557141213
+  "triedAt": 1797499715081
  },
  "amd-ryzen-9-9950x": {
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/AMD_Ryzen_9_9950X_2.jpg/960px-AMD_Ryzen_9_9950X_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -147,40 +147,40 @@
   "license": "CC BY-SA 4.0"
  },
  "intel-core-i3-12100": {
-  "triedAt": 1794557144040
+  "triedAt": 1797499715554
  },
  "intel-core-i3-12100f": {
-  "triedAt": 1794557144644
+  "triedAt": 1797499716194
  },
  "intel-core-i3-13100": {
-  "triedAt": 1794557145207
+  "triedAt": 1797499716669
  },
  "intel-core-i3-13100f": {
-  "triedAt": 1794557145815
+  "triedAt": 1797499717238
  },
  "intel-core-i3-14100": {
-  "triedAt": 1794557146404
+  "triedAt": 1797499717859
  },
  "intel-core-i3-14100f": {
-  "triedAt": 1794557147114
+  "triedAt": 1797499718421
  },
  "intel-core-i5-12400": {
-  "triedAt": 1794557147548
+  "triedAt": 1797499718892
  },
  "intel-core-i5-12600k": {
-  "triedAt": 1794557148666
+  "triedAt": 1797499719585
  },
  "intel-core-i5-12600kf": {
-  "triedAt": 1794557149271
+  "triedAt": 1797499720066
  },
  "intel-core-i5-13400": {
-  "triedAt": 1794557149668
+  "triedAt": 1797499720626
  },
  "intel-core-i5-13400f": {
-  "triedAt": 1794557150296
+  "triedAt": 1797499721078
  },
  "intel-core-i5-13500": {
-  "triedAt": 1794557150947
+  "triedAt": 1797499721572
  },
  "intel-core-i5-13600k": {
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Intel_Core_i5_13600K.jpg/960px-Intel_Core_i5_13600K.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -195,22 +195,22 @@
   "license": "CC BY-SA 4.0"
  },
  "intel-core-i5-14400": {
-  "triedAt": 1794557152545
+  "triedAt": 1797499722078
  },
  "intel-core-i5-14400f": {
-  "triedAt": 1794557153148
+  "triedAt": 1797499722527
  },
  "intel-core-i5-14500": {
-  "triedAt": 1794557153741
+  "triedAt": 1797499723065
  },
  "intel-core-i5-14600kf": {
-  "triedAt": 1794557155073
+  "triedAt": 1797499723542
  },
  "intel-core-i7-12700": {
-  "triedAt": 1794557155699
+  "triedAt": 1797499724014
  },
  "intel-core-i7-12700f": {
-  "triedAt": 1794557156359
+  "triedAt": 1797499724610
  },
  "intel-core-i7-12700k": {
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Intel_Core_i7_12700K.jpg/960px-Intel_Core_i7_12700K.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -225,10 +225,10 @@
   "license": "CC BY-SA 4.0"
  },
  "intel-core-i7-13700": {
-  "triedAt": 1794557158341
+  "triedAt": 1797499725168
  },
  "intel-core-i7-13700f": {
-  "triedAt": 1794557158901
+  "triedAt": 1797499725641
  },
  "intel-core-i7-13700k": {
   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Intel_Core_i7_13700K.jpg/960px-Intel_Core_i7_13700K.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -237,7 +237,7 @@
   "license": "CC BY 4.0"
  },
  "intel-core-i7-13700kf": {
-  "triedAt": 1794557160070
+  "triedAt": 1797499726254
  },
  "intel-core-i7-14700": {
   "triedAt": 1795330824590

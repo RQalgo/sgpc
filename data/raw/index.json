@@ -3,52 +3,52 @@
   "indexPageRead": true,
   "shops": {
     "bizgram": {
-      "driveId": "1cTFmrsWKqyXj4NuD_vR7q2CI2IxFTzzH",
-      "filename": "Bizgram_pricelist_2026-11-15.pdf",
-      "listDate": "2026-11-15",
-      "sha256": "e731f715544561eabed71c7455af369907ec14e22a514827223139d8c77b826b",
-      "bytes": 525967,
-      "fetchedAt": "2026-11-22T07:00:10.890Z"
+      "driveId": "1gsc8ROE7fHKwKrcyVvsQLWR-GdgETcC4",
+      "filename": "Bizgram_pricelist_2026-12-12.pdf",
+      "listDate": "2026-12-12",
+      "sha256": "67fe2dd3f086d82caf1e2cc96e550f8457e89cf9cba686b18d21e9374756e6dd",
+      "bytes": 524483,
+      "fetchedAt": "2026-12-17T09:28:10.969Z"
     },
     "dynacore": {
-      "driveId": "1wy6ibYqOWEqExSNcJ8eajwyL3-EOntiR",
-      "filename": "Dynacore_pricelist_2026-11-14.pdf",
-      "listDate": "2026-11-14",
-      "sha256": "946ba99748b5fca0f30836bc349e033cd61d969ac0131bcdcd2f8863f675b4b9",
-      "bytes": 1833934,
-      "fetchedAt": "2026-11-22T07:00:12.675Z"
+      "driveId": "1GSbMNLxvM_m_oO5SWYnpnM1UUWQageq9",
+      "filename": "Dynacore_pricelist_2026-12-11.pdf",
+      "listDate": "2026-12-11",
+      "sha256": "7166d89d3fa025aac28380dc42f6b5046970585e3f26c149cccb6d4af6acfd83",
+      "bytes": 5396627,
+      "fetchedAt": "2026-12-17T09:28:12.296Z"
     },
     "fuwell": {
-      "driveId": "1udBCTjGAatjmoQ1DKrT6AjhZYRXeQfoq",
-      "filename": "Fuwell_pricelist_2026-10-31.pdf",
-      "listDate": "2026-10-31",
-      "sha256": "f884378f76827bc66b0ff473b39301bf7cc7e38bcbb3b2504bdfc9407c66845d",
-      "bytes": 677787,
-      "fetchedAt": "2026-11-22T07:00:13.692Z"
+      "driveId": "1bGcRh1uLUEfBBA25AM0XbTk-hKLoz08o",
+      "filename": "Fuwell_pricelist_2026-12-12.pdf",
+      "listDate": "2026-12-12",
+      "sha256": "de0e69e0b7cd3b8b7d853da534f643a1b17e7646bb972929fc2b3ad95b6fc3d4",
+      "bytes": 680239,
+      "fetchedAt": "2026-12-17T09:28:12.906Z"
     },
     "infinity": {
-      "driveId": "1Wh1K6Azfmv_e7EmK0SA1DVhr8j8f-kTE",
-      "filename": "Infinity_pricelist_2026-11-07.pdf",
-      "listDate": "2026-11-07",
-      "sha256": "611f7fdf5387bcc3aaa1580d5266c5ddd8022acf31f321f25c408df1c17d531e",
-      "bytes": 1022203,
-      "fetchedAt": "2026-11-22T07:00:15.015Z"
+      "driveId": "1jSwPelI4ZGVVX_LxIqYFe8V6blXktHwd",
+      "filename": "Infinity_pricelist_2026-11-28.pdf",
+      "listDate": "2026-11-28",
+      "sha256": "038719d43a1d6b0f5d02a11602ee183834fa088448f0358814547c2d3992be12",
+      "bytes": 1022210,
+      "fetchedAt": "2026-12-17T09:28:13.914Z"
     },
     "laser": {
-      "driveId": "1MsK7FOVOwx5_BGr5ElfdKrNjpXJJTqSn",
-      "filename": "Laser_pricelist_2026-11-06.pdf",
-      "listDate": "2026-11-06",
-      "sha256": "50657daa49f6c25d9aeaf26823f1546ebc59ddeed89b29d8844fc9f89cd5e435",
-      "bytes": 3247156,
-      "fetchedAt": "2026-11-22T07:00:16.913Z"
+      "driveId": "13WzAGJtu7jm4QE9lcYWRpuAayqrpZ95o",
+      "filename": "Laser_pricelist_2026-12-11.pdf",
+      "listDate": "2026-12-11",
+      "sha256": "66224b4b451d1b94d52209bcd108b3298a925d761aa38c2b8240ae5d7a476ac3",
+      "bytes": 3634907,
+      "fetchedAt": "2026-12-17T09:28:16.666Z"
     },
     "pcthemes": {
-      "driveId": "1BCxL7D4IwibuplBcJhuDWnONxG1IrItE",
-      "filename": "Pcthemes_pricelist_2026-10-23.pdf",
-      "listDate": "2026-10-23",
-      "sha256": "8a4ee9147c07d98c2de540827d18c6bdba0349daf3d47ca7473202582fc4cdc6",
-      "bytes": 6562135,
-      "fetchedAt": "2026-11-22T07:00:18.917Z"
+      "driveId": "1LrqCGODPUE16oGDtD_ocRdAgmKN9Nwmz",
+      "filename": "Pcthemes_pricelist_2026-11-21.pdf",
+      "listDate": "2026-11-21",
+      "sha256": "b9c22241421af00e231a46d01a4add9a4e99426b07ea8efd8e8ea3c5f8e1fe69",
+      "bytes": 962063,
+      "fetchedAt": "2026-12-17T09:28:17.178Z"
     },
     "primepc": {
       "driveId": "1pI2atSUByc-HuyahK-0rAEjR4V7qPl30",
@@ -59,12 +59,12 @@
       "fetchedAt": "2026-11-12T16:03:54.814Z"
     },
     "techdeals": {
-      "driveId": "1uf_RQdcEf1gviXOZitKh_ZNucHi_LQVd",
-      "filename": "Techdeals Latest Pricelist_2026-11-14.pdf",
-      "listDate": "2026-11-14",
-      "sha256": "1820f3a221df3f2e0ced1437ee1fab26f0521458a4f034379551ef754e218c4e",
-      "bytes": 3632296,
-      "fetchedAt": "2026-11-22T07:00:21.294Z"
+      "driveId": "1JIQ4DTd8ecEteQwQDjXB6Jta8i6KgrzX",
+      "filename": "Techdeals Latest Pricelist 12-Dec-26 @ #04-69_17 SimLim Square, SG188504.pdf",
+      "listDate": null,
+      "sha256": "ed21fa59429830736425c975936085fa1fda7e71003008f05e0245491afa8d43",
+      "bytes": 3633666,
+      "fetchedAt": "2026-12-17T09:28:18.108Z"
     },
     "tradepac": {
       "driveId": "1v1rtnTS0bs4k_UM87tB8yX3lQaZVW-6E",
